@@ -18,5 +18,8 @@ Pusat repositori terintegrasi **GitHub • Vercel • Cloudflare Pages • Supab
 - `ghanisyifanur@gmail.com` — Vercel, Supabase & Cloud Produksi
 
 <!-- LIVE_STATUS_START -->
-_Status otomatis diperbarui setiap 6 jam oleh GitHub Actions._
+**Last Live Sync:** 2026-12-04 20:06 UTC
+- Super-Suite Dynamic Hub: HTTP `200`
+- BarcodeInstansi Pro (CF Pages): HTTP `200`
+- Supabase Core (rcabjsojpqgljbefadpt): HTTP `401`
 <!-- LIVE_STATUS_END -->
