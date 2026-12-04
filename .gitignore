@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.vercel/
+.wrangler/
+vault-files/
+.env
+.env.local
+.env.*.local
+*ADMIN_ACCESS*
+*CREDENTIALS*
+*.key
+*.pem
+*.sqlite

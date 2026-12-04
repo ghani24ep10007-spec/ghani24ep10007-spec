@@ -1,0 +1,31 @@
+name: Live Ecosystem Status Sync
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe Live Endpoints & Update README
+        run: |
+          TS=$(date -u +"%Y-%m-%d %H:%M UTC")
+          C1=$(curl -s -o /dev/null -w "%{http_code}" https://ghani-super-suite.vercel.app/ecosystem)
+          C2=$(curl -s -o /dev/null -w "%{http_code}" https://barcode-instansi-pro.pages.dev/)
+          C3=$(curl -s -o /dev/null -w "%{http_code}" https://rcabjsojpqgljbefadpt.supabase.co/auth/v1/health)
+          node -e "
+            const fs = require('fs');
+            let md = fs.readFileSync('README.md','utf8');
+            const block = '<!-- LIVE_STATUS_START -->\n**Last Live Sync:** $TS\n- Super-Suite Dynamic Hub: HTTP \`$C1\`\n- BarcodeInstansi Pro (CF Pages): HTTP \`$C2\`\n- Supabase Core (rcabjsojpqgljbefadpt): HTTP \`$C3\`\n<!-- LIVE_STATUS_END -->';
+            md = md.replace(/<!-- LIVE_STATUS_START -->[\s\S]*?<!-- LIVE_STATUS_END -->/, block);
+            fs.writeFileSync('README.md', md);
+          "
+      - run: |
+          git config user.name "Rizqi Ghani Adinata"
+          git config user.email "ghani.24ep10007@students.unugha.id"
+          git add README.md
+          git diff --cached --quiet || git commit -m "chore: live ecosystem status sync" -m "Co-authored-by: Rizqi Ghani <maulanasahir895@gmail.com>" -m "Co-authored-by: Ghani Syifa <ghanisyifanur@gmail.com>"
+          git push
