@@ -1,0 +1,14 @@
+<svg width="100%" height="70" viewBox="0 0 900 70" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="70" rx="12" fill="url(#fbg)"/>
+  <text x="450" y="41" font-family="monospace" font-size="13" font-weight="700" fill="#10b981" text-anchor="middle">
+    github.com/ghani24ep10007-spec &bull; Automated Full CD &bull; Zero index.html
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="2.8s" repeatCount="indefinite"/>
+  </text>
+</svg>
