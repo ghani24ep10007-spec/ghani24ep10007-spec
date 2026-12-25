@@ -1,0 +1,8 @@
+<svg width="100%" height="100" viewBox="0 0 880 100" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="g_gantt" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#10b981"/></linearGradient></defs>
+  <rect width="880" height="100" rx="12" fill="#090d16" stroke="url(#g_gantt)" stroke-width="2"/>
+  <rect x="0" y="0" width="8" height="100" rx="4" fill="url(#g_gantt)"/>
+  <text x="28" y="42" font-family="system-ui,Segoe UI,sans-serif" font-size="22" font-weight="800" fill="#f8fafc">PROJECT MANAGEMENT SYSTEM</text>
+  <text x="28" y="70" font-family="monospace" font-size="13" fill="#f59e0b">Sprint • Timeline • Resource Control</text>
+  <rect x="700" y="25" width="120" height="8" rx="4" fill="#1e293b"/><rect x="700" y="25" width="60" height="8" rx="4" fill="#f59e0b"><animate attributeName="width" values="30;110;30" dur="3s" repeatCount="indefinite"/></rect><rect x="700" y="45" width="120" height="8" rx="4" fill="#1e293b"/><rect x="720" y="45" width="50" height="8" rx="4" fill="#10b981"><animate attributeName="x" values="700;760;700" dur="3.5s" repeatCount="indefinite"/></rect><rect x="700" y="65" width="120" height="8" rx="4" fill="#1e293b"/><rect x="700" y="65" width="90" height="8" rx="4" fill="#f59e0b"><animate attributeName="width" values="90;40;90" dur="2.8s" repeatCount="indefinite"/></rect>
+</svg>

@@ -1,0 +1,41 @@
+<svg width="100%" height="220" viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617">
+        <animate attributeName="stop-color" values="#020617;#0f172a;#022c22;#020617" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#0f172a">
+        <animate attributeName="stop-color" values="#0f172a;#1e1b4b;#064e3b;#0f172a" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="220" rx="14" fill="url(#bg)"/>
+  <!-- Grid bergerak -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.5">
+    <line x1="0" y1="55" x2="900" y2="55"><animate attributeName="y1" values="0;220" dur="6s" repeatCount="indefinite"/><animate attributeName="y2" values="0;220" dur="6s" repeatCount="indefinite"/></line>
+    <line x1="0" y1="110" x2="900" y2="110"><animate attributeName="y1" values="55;220;0;55" dur="7s" repeatCount="indefinite"/><animate attributeName="y2" values="55;220;0;55" dur="7s" repeatCount="indefinite"/></line>
+  </g>
+  <!-- Lingkaran orbital -->
+  <circle cx="450" cy="110" r="85" fill="none" stroke="url(#neon)" stroke-width="1.5" stroke-dasharray="14 8" opacity="0.45">
+    <animateTransform attributeName="transform" type="rotate" from="0 450 110" to="360 450 110" dur="18s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="450" cy="110" r="65" fill="none" stroke="#22d3ee" stroke-width="1" stroke-dasharray="6 6" opacity="0.35">
+    <animateTransform attributeName="transform" type="rotate" from="360 450 110" to="0 450 110" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <text x="450" y="95" font-family="system-ui,Segoe UI,sans-serif" font-size="34" font-weight="800" fill="#f8fafc" text-anchor="middle" letter-spacing="1.5">
+    RIZQI GHANI ADINATA
+    <animate attributeName="opacity" values="0.88;1;0.88" dur="3s" repeatCount="indefinite"/>
+  </text>
+  <text x="450" y="130" font-family="monospace" font-size="16" font-weight="700" fill="url(#neon)" text-anchor="middle">
+    DYNAMIC CLOUD &amp; AI ECOSYSTEM &bull; 7 MATA KULIAH HUB
+  </text>
+  <rect x="260" y="150" width="380" height="4" rx="2" fill="#1e293b"/>
+  <rect x="260" y="150" width="120" height="4" rx="2" fill="url(#neon)">
+    <animate attributeName="x" values="260;520;260" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+</svg>

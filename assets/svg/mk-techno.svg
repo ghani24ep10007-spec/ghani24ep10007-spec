@@ -1,0 +1,8 @@
+<svg width="100%" height="100" viewBox="0 0 880 100" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="g_growth" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#eab308"/><stop offset="100%" stop-color="#22c55e"/></linearGradient></defs>
+  <rect width="880" height="100" rx="12" fill="#090d16" stroke="url(#g_growth)" stroke-width="2"/>
+  <rect x="0" y="0" width="8" height="100" rx="4" fill="url(#g_growth)"/>
+  <text x="28" y="42" font-family="system-ui,Segoe UI,sans-serif" font-size="22" font-weight="800" fill="#f8fafc">TECHNOPRENEURSHIP 2</text>
+  <text x="28" y="70" font-family="monospace" font-size="13" fill="#eab308">MVP • Monetization • Growth Metrics</text>
+  <polyline points="690,75 730,60 760,65 800,35 840,20" fill="none" stroke="#eab308" stroke-width="3" stroke-linecap="round"/><circle cx="840" cy="20" r="6" fill="#22c55e"><animate attributeName="r" values="4;9;4" dur="1.6s" repeatCount="indefinite"/></circle>
+</svg>
