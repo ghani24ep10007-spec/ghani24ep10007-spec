@@ -8,7 +8,7 @@
   </defs>
   <rect width="900" height="70" rx="12" fill="url(#fbg)"/>
   <text x="450" y="41" font-family="monospace" font-size="13" font-weight="700" fill="#10b981" text-anchor="middle">
-    github.com/ghani24ep10007-spec &bull; Automated Full CD &bull; Zero index.html
+    github.com/ghani24ep10007-spec &#8226; Automated Full CD &#8226; Zero index.html
     <animate attributeName="opacity" values="0.7;1;0.7" dur="2.8s" repeatCount="indefinite"/>
   </text>
 </svg>

@@ -26,7 +26,7 @@
     <animate attributeName="opacity" values="0.88;1;0.88" dur="3s" repeatCount="indefinite"/>
   </text>
   <text x="450" y="122" font-family="monospace" font-size="15" font-weight="700" fill="url(#hneon)" text-anchor="middle">
-    Dynamic Cloud &amp; AI Ecosystem &bull; 7 Mata Kuliah Hub
+    Dynamic Cloud &amp; AI Ecosystem &#8226; 7 Mata Kuliah Hub
   </text>
   <rect x="270" y="144" width="360" height="4" rx="2" fill="#1e293b"/>
   <rect x="270" y="144" width="110" height="4" rx="2" fill="url(#hneon)">
