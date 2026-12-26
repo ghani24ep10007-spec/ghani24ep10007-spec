@@ -84,3 +84,11 @@
 <p align="center">
   <img src="./assets/svg/footer-banner.svg" width="100%" alt="Footer Banner" />
 </p>
+
+<!-- LIVE_SERVER_SVG_START -->
+## Snapshot Arsitektur & Ekosistem Lokal
+
+<p><img src="./assets/svg/live-server-status.svg" width="100%" alt="Snapshot Status Server Lokal" /></p>
+<p><img src="./assets/svg/laptop-apps-logos.svg" width="100%" alt="Peta Logo Stack dan Ekstensi Laptop" /></p>
+<sub>Snapshot diperbarui berkala melalui skrip lokal (tanpa IP privat atau kredensial).</sub>
+<!-- LIVE_SERVER_SVG_END -->
